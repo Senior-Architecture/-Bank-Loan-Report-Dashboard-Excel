@@ -1,5 +1,7 @@
 # 🏦 Bank Loan Report Dashboard
 
+## Hey Everyone, I am Saba from Georgia. Welcome to my project!!!
+
 ## 📂 Dataset
 Access the dataset used for this project in CSV format here: [Dataset CSV File](https://github.com/Bhushan148/Bank-Loan-Report-Dashboard-Excel/blob/main/Dataset.csv)
 
@@ -125,5 +127,3 @@ Here are some sample images from the Bank Loan Report Dashboard:
 ### 💡 *"Every challenge is an opportunity to grow. Keep pushing your boundaries."*
 
 ---
-
-### 🚀 Project Development by Bhushan Gawali
